@@ -1,16 +1,47 @@
-## Hi there 👋
 
-<!--
-**lakshmiannapurna-avula/lakshmiannapurna-avula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋 I'm Lakshmi Annapurna Avula
 
-Here are some ideas to get you started:
+Senior SDET | QA Automation Engineer with 9+ years of experience in automation and backend validation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+
+- Java
+- Selenium WebDriver
+- REST API Testing
+- Spring Boot
+- TestNG
+- Maven
+- Jenkins CI/CD
+- Docker
+- AWS
+- SQL / Database Validation
+
+## 🏦 Business Domains
+
+- Payments
+- Banking
+- Digital Wallets
+
+## 🚀 Deployments & DevOps
+
+- Jenkins Pipelines
+- AWS Cloud
+- Docker Containers
+- CI/CD Automation
+
+## 📂 Automation Projects
+
+### Selenium Automation Framework
+Automation framework using Java, Selenium, TestNG and Page Object Model.
+
+### REST API Automation Framework
+API automation using REST Assured, Spring Boot and database validations.
+
+### Cucumber BDD Automation
+Behavior Driven Development automation framework using Cucumber.
+
+## 📫 Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/lakshmi-avula-1635b11a5
+
+GitHub: https://github.com/lakshmiannapurna-avula
